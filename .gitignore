@@ -1,0 +1,10 @@
+**__pycache__**
+.vscode/
+configs/CONFIGS.json
+.pytest_cache/
+LOGS/
+data/
+pyproject.toml
+references/
+dist
+org_inline_coder
